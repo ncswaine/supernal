@@ -1,4 +1,4 @@
-# The Grimoire of supernal
+# The Grimoire of Supernal
 
 *supernal - summons the Super key the uConsole was never given.*
 
